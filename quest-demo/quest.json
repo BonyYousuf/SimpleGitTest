@@ -6,5 +6,10 @@
     "pier",
     "cliffs",
     "lighthouse"
-  ]
+  ],
+  "progress": {
+    "required": 3,
+    "countUniqueOnly": true,
+    "persistOnSave": true
+  }
 }
