@@ -1,0 +1,10 @@
+{
+  "id": "harbor-lights",
+  "title": "Harbor Lights",
+  "objective": "Light the three beacons before dusk.",
+  "beacons": [
+    "pier",
+    "cliffs",
+    "lighthouse"
+  ]
+}
