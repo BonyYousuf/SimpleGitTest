@@ -11,5 +11,10 @@
     "required": 3,
     "countUniqueOnly": true,
     "persistOnSave": true
+  },
+  "reward": {
+    "coins": 75,
+    "badge": "Harbor Keeper",
+    "grantOnce": true
   }
 }
