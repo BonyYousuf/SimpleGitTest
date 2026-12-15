@@ -1,0 +1,8 @@
+{
+  "questId": "harbor-lights",
+  "lit": [
+    "pier",
+    "cliffs"
+  ],
+  "status": "active"
+}
