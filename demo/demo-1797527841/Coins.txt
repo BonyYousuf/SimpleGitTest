@@ -1,0 +1,2 @@
+Add coin pickup
+Made-up demo file.
